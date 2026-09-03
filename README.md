@@ -45,6 +45,22 @@
       <a href="https://github.com/Douglock/foco-ds"><strong>Ver Repositório →</strong></a>
     </td>
   </tr>
+  <tr>
+    <td width="100%">
+      <h3>📚 <a href="https://github.com/Douglock/flow-reader">Flow Reader</a></h3>
+      <p>
+        Leitor local-first de EPUBs e quadrinhos para Obsidian. Reúne biblioteca visual, destaques e comentários sincronizados no Vault, leitura rápida, modos Thread/Stories/Carrossel e suporte a CBZ.
+      </p>
+      <p>
+        <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript" />
+        <img src="https://img.shields.io/badge/Obsidian-7C3AED?style=flat-square&logo=obsidian&logoColor=white" alt="Obsidian" />
+        <img src="https://img.shields.io/badge/Local--first-10b981?style=flat-square" alt="Local-first" />
+        <img src="https://img.shields.io/badge/EPUB%20%2B%20CBZ-ff4d55?style=flat-square" alt="EPUB e CBZ" />
+        <img src="https://img.shields.io/badge/Open%20Source-MIT-emerald?style=flat-square" alt="MIT" />
+      </p>
+      <a href="https://github.com/Douglock/flow-reader"><strong>Ver Repositório →</strong></a>
+    </td>
+  </tr>
 </table>
 
 ---
