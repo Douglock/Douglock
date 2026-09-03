@@ -47,7 +47,7 @@
   </tr>
   <tr>
     <td width="100%">
-      <h3>📚 <a href="https://github.com/Douglock/flow-reader">Flow Reader</a></h3>
+      <h3>📚 <a href="https://github.com/Douglock/leitura-ds">Leitura DS</a></h3>
       <p>
         Leitor local-first de EPUBs e quadrinhos para Obsidian. Reúne biblioteca visual, destaques e comentários sincronizados no Vault, leitura rápida, modos Thread/Stories/Carrossel e suporte a CBZ.
       </p>
@@ -58,7 +58,7 @@
         <img src="https://img.shields.io/badge/EPUB%20%2B%20CBZ-ff4d55?style=flat-square" alt="EPUB e CBZ" />
         <img src="https://img.shields.io/badge/Open%20Source-MIT-emerald?style=flat-square" alt="MIT" />
       </p>
-      <a href="https://github.com/Douglock/flow-reader"><strong>Ver Repositório →</strong></a>
+      <a href="https://github.com/Douglock/leitura-ds"><strong>Ver Repositório →</strong></a>
     </td>
   </tr>
 </table>
