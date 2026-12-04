@@ -6,7 +6,7 @@
 
 **Modo Sistema** · Meu sistema no Obsidian pra organizar projetos e escolher a próxima tarefa. Uso a ideia de quests de RPG: uma por vez.
 
-**Agência Theds** · Antes, cada ajuste de um post passava por mim. Hoje o cliente aprova ou pede mudanças pelo link, direto pra equipe.
+[**Agência Theds**](https://theds.com.br/) · Antes, cada ajuste de um post passava por mim. Hoje o cliente aprova ou pede mudanças pelo link, direto pra equipe.
 
 [**MedEstuda**](https://medestuda.com.br/) · Sou cofundador de uma plataforma de questões pra quem estuda pra residência médica.
 
