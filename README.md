@@ -10,4 +10,6 @@
 
 [**MedEstuda**](https://medestuda.com.br/) · Sou cofundador de uma plataforma de questões pra quem estuda pra residência médica.
 
+[**Calisland**](https://calisland.app/) · Criei um app de calistenia com treinos por nível e um mapa de progressão do zero até o muscle-up.
+
 [Site](https://doug.theds.pro) · [Trabalhe Menos Terça](https://trabalhemenosterca.substack.com/) · [X](https://x.com/odougsantana)
