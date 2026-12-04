@@ -12,4 +12,8 @@
 
 [**Calisland**](https://calisland.app/) · Criei um app de calistenia com treinos por nível e um mapa de progressão do zero até o muscle-up.
 
-[Site](https://doug.theds.pro) · [Trabalhe Menos Terça](https://trabalhemenosterca.substack.com/) · [X](https://x.com/odougsantana)
+## Newsletter
+
+[**Trabalhe Menos Terça**](https://trabalhemenosterca.substack.com/) · Escrevo sobre os sistemas e automações que testo no meu próprio trabalho, do que deu certo ao que precisei refazer. [Inscreva-se](https://trabalhemenosterca.substack.com/subscribe).
+
+[Site](https://doug.theds.pro) · [X](https://x.com/odougsantana)
