@@ -14,7 +14,7 @@ I build systems and AI agents so I can work less. I run a marketing agency in Br
 
 One shortcut arranges the windows on your Mac. Another brings back a whole project. It works with Stage Manager, and your data stays on your Mac.
 
-🪟 [**plano**](https://github.com/Douglock/plano): Open-source window manager for Mac, written in Swift.
+🪟 [**plano**](https://github.com/Douglock/plano): Free, open-source window manager for Mac, written in Swift. [Download it](https://plano.theds.com.br/)
 
 ---
 

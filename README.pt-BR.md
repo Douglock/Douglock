@@ -14,7 +14,7 @@ Crio sistemas e agentes de IA para trabalhar menos. Tenho uma agência de market
 
 Um atalho arruma as janelas do Mac. Outro traz de volta um projeto inteiro. Funciona com o Organizador de Palco, e os seus dados ficam no seu Mac.
 
-🪟 [**plano**](https://github.com/Douglock/plano/blob/main/README.pt-BR.md): organizador de janelas para Mac, de código aberto, feito em Swift.
+🪟 [**plano**](https://github.com/Douglock/plano/blob/main/README.pt-BR.md): organizador de janelas para Mac, grátis e de código aberto, feito em Swift. [Baixe aqui](https://plano.theds.com.br/)
 
 ---
 
