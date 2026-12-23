@@ -4,7 +4,7 @@
 
 I build systems and AI agents so I can work less. I run a marketing agency in Brazil, and most of what I make starts as a fix for something that was eating my own time.
 
-🐦 [X](https://x.com/odougsantana) · 📸 [Instagram](https://www.instagram.com/dougsan/) · ✍️ [Substack](https://trabalhemenosterca.substack.com/) · 🌐 [Website](https://doug.theds.pro)
+🐦 [X](https://x.com/dougsanx) · 📸 [Instagram](https://www.instagram.com/dougsan/) · ✍️ [Substack](https://trabalhemenosterca.substack.com/) · 🌐 [Website](https://doug.theds.pro)
 
 ---
 

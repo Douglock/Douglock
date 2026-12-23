@@ -4,7 +4,7 @@
 
 Crio sistemas e agentes de IA para trabalhar menos. Tenho uma agência de marketing, e quase tudo que faço começa como solução para algo que estava tomando o meu tempo.
 
-🐦 [X](https://x.com/odougsantana) · 📸 [Instagram](https://www.instagram.com/dougsan/) · ✍️ [Substack](https://trabalhemenosterca.substack.com/) · 🌐 [Site](https://doug.theds.pro)
+🐦 [X](https://x.com/dougsanx) · 📸 [Instagram](https://www.instagram.com/dougsan/) · ✍️ [Substack](https://trabalhemenosterca.substack.com/) · 🌐 [Site](https://doug.theds.pro)
 
 ---
 
